@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient( rgb(10, 10, 10), rgba(0, 0, 0, 0));
+    padding: 2rem 3rem;
+    position: fixed;
+    width: 100%;
+}
+
+.links{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.button{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.button button{
+    border: 1px solid white;
+    border-radius: 50px;
+    background: rgba(255,255, 255, 0);
+    padding: 0.6rem;
+    color: aliceblue;
+}
